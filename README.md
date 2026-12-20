@@ -231,3 +231,6 @@ weitergeben, auch kommerziell, solange der Lizenztext dabei bleibt. Es gibt kein
 | `src/winutil.rs` | Windows-Helfer (Job-Objekt, Papierkorb, Bildschirm, Einzelinstanz …) |
 | `src/config.rs` | Einstellungen |
 | `src/selftest.rs` | Test ohne Fenster |
+
+
+<img width="1024" height="1024" alt="image-1797550814137" src="https://github.com/user-attachments/assets/daa89a37-c0e9-466e-b912-bf8b835a6c68" />
