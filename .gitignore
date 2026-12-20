@@ -1,0 +1,5 @@
+# Build-Ergebnisse gehören nicht ins Repository, die Exe kommt als Release-Download
+/target/
+/rustclip.exe
+/rustclip.old.exe
+/release/
